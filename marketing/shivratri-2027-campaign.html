@@ -1,0 +1,703 @@
+<title>Kanha ASA Shivratri 2027 Playbook</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: sticky contents rail on the left (desktop), single column on phones; sections as numbered chapters because the brief's A–I order is the real reading order. */
+:root{
+  --bg:#f7f9fc; --surface:#ffffff; --ink:#14233a; --muted:#56657d; --line:#dbe3ee;
+  --blue:#1d4f91; --blue-soft:#e6eef9; --green:#2b7a57; --green-soft:#e3f2ea;
+  --gold:#a8791f; --gold-soft:#f8efd9; --red:#b3362f; --red-soft:#fbe7e5;
+  --code:#f1f4f9;
+  --f-head:"Plus Jakarta Sans",system-ui,sans-serif;
+  --f-body:"Inter","Noto Sans Devanagari",system-ui,sans-serif;
+  --f-hi:"Noto Sans Devanagari","Inter",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1724; --surface:#152233; --ink:#e7eef8; --muted:#9fb0c8; --line:#26384f;
+  --blue:#7fb0ef; --blue-soft:#1a2f4a; --green:#6cc79c; --green-soft:#16332a;
+  --gold:#e0b45a; --gold-soft:#3a2f17; --red:#f08b83; --red-soft:#3d1f1d; --code:#1b2a3e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1724; --surface:#152233; --ink:#e7eef8; --muted:#9fb0c8; --line:#26384f;
+  --blue:#7fb0ef; --blue-soft:#1a2f4a; --green:#6cc79c; --green-soft:#16332a;
+  --gold:#e0b45a; --gold-soft:#3a2f17; --red:#f08b83; --red-soft:#3d1f1d; --code:#1b2a3e; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.62 var(--f-body)}
+.wrap{max-width:1240px;margin:0 auto;padding-block:28px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);align-self:start;max-height:calc(100vh - 32px);overflow:auto;font-size:13px}
+nav.toc a{display:block;color:var(--muted);text-decoration:none;padding:4px 8px;border-left:2px solid var(--line)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--blue);border-left-color:var(--blue);outline:none}
+nav.toc .tt{font:700 11px var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 8px 8px}
+main{min-width:0}
+header.top{border-bottom:3px solid var(--gold);padding-bottom:22px;margin-bottom:28px}
+.eyebrow{font:700 12px var(--f-head);letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+h1{font:800 clamp(28px,4vw,42px)/1.12 var(--f-head);margin:6px 0 10px;text-wrap:balance;color:var(--blue)}
+h2{font:800 25px/1.2 var(--f-head);margin:56px 0 6px;text-wrap:balance;color:var(--blue);scroll-margin-top:16px}
+h2 .k{color:var(--gold);margin-right:10px}
+h3{font:700 18px/1.3 var(--f-head);margin:30px 0 8px;text-wrap:balance}
+h4{font:700 14px var(--f-head);margin:18px 0 6px;letter-spacing:.02em}
+p{margin:8px 0;max-width:78ch}
+.lede{font-size:17px;color:var(--muted);max-width:72ch}
+.hi{font-family:var(--f-hi)}
+ul,ol{padding-left:22px;margin:8px 0}
+li{margin:3px 0}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font:600 12px var(--f-body);padding:3px 10px;border-radius:99px;background:var(--blue-soft);color:var(--blue)}
+.chip.g{background:var(--green-soft);color:var(--green)}
+.chip.y{background:var(--gold-soft);color:var(--gold)}
+.chip.r{background:var(--red-soft);color:var(--red)}
+.callout{border-left:4px solid var(--blue);background:var(--surface);padding:14px 18px;margin:16px 0;border-radius:0 8px 8px 0}
+.callout.stop{border-color:var(--red);background:var(--red-soft)}
+.callout.warn{border-color:var(--gold);background:var(--gold-soft)}
+.callout.ok{border-color:var(--green);background:var(--green-soft)}
+.callout strong:first-child{display:block;font-family:var(--f-head);margin-bottom:4px}
+.tbl{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+th{font:700 12px var(--f-head);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:var(--code)}
+tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-width:0}
+.card h3,.card h4{margin-top:0}
+.prompt{position:relative;background:var(--code);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:8px 0;font:12.5px/1.55 var(--f-mono);white-space:pre-wrap;word-break:break-word}
+.prompt .lab{display:block;font:700 10.5px var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.copy{position:absolute;top:8px;right:8px;font:600 11px var(--f-body);border:1px solid var(--line);background:var(--surface);color:var(--blue);border-radius:6px;padding:3px 8px;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.vid{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
+.vid .vh{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;justify-content:space-between}
+.vid h3{margin:0;color:var(--blue)}
+.vo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.vo div{min-width:0}
+.small{font-size:13px;color:var(--muted)}
+.wa{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+.bubble{background:var(--green-soft);border-radius:10px 10px 10px 2px;padding:10px 12px;margin:6px 0;max-width:62ch;white-space:pre-wrap;font-size:14px}
+.bubble.u{background:var(--blue-soft);margin-left:auto;border-radius:10px 10px 2px 10px}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.btns span{font:600 12px var(--f-body);border:1px solid var(--green);color:var(--green);border-radius:99px;padding:2px 10px}
+.check li{list-style:none;margin-left:-22px;padding-left:26px;position:relative}
+.check li::before{content:"";position:absolute;left:2px;top:6px;width:13px;height:13px;border:2px solid var(--green);border-radius:3px}
+footer{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}nav.toc{position:static;max-height:none;columns:2;column-gap:12px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Contents">
+  <p class="tt">Contents</p>
+  <a href="#now">0 · Pehle ye padhein</a>
+  <a href="#arch">1 · Campaign architecture</a>
+  <a href="#creative">A · 10 creative concepts</a>
+  <a href="#video">B · 10 video ads</a>
+  <a href="#image">C · 10 image ads</a>
+  <a href="#meta">D · Meta Ads setup</a>
+  <a href="#google">E · Google Ads setup</a>
+  <a href="#whatsapp">F · WhatsApp flows</a>
+  <a href="#landing">G · Landing pages + T&amp;C</a>
+  <a href="#calendar">H · Calendar</a>
+  <a href="#perf">I · Budget, scaling, economics</a>
+  <a href="#daily">Daily checklist</a>
+  <a href="#compliance">Compliance checklist</a>
+</nav>
+
+<main>
+<header class="top">
+  <div class="eyebrow">Kanha ASA · Maha Shivratri 2027 · 5 Mukhi Rudraksha</div>
+  <h1>₹1 per bead. Ek crore daane. Ek Shivratri.</h1>
+  <p class="lede">Retail aur wholesale ke liye national campaign playbook: ad copy, video scripts, image prompts, Meta aur Google ka setup, WhatsApp flows, landing pages, calendar aur budget plan. Sab aaj (26 Nov 2026) ke account data par based hai.</p>
+  <div class="meta-row">
+    <span class="chip">Offer: ₹1 / bead, retail = wholesale rate</span>
+    <span class="chip g">Retail shipping ₹100 / order</span>
+    <span class="chip y">Lucky Draw: 1 winner, 10 g gold coin</span>
+    <span class="chip r">Lucky Draw ads: legal review ke baad hi</span>
+  </div>
+</header>
+
+<!-- ===================== 0 ===================== -->
+<h2 id="now"><span class="k">0</span>Pehle ye padhein: aaj ki asli sthiti</h2>
+<p>Ye playbook kisi khaali account ke liye nahi likha gaya. Aaj tak ka data:</p>
+<div class="tbl"><table>
+<thead><tr><th>Cheez</th><th>Aaj ki sthiti</th><th>Matlab</th></tr></thead>
+<tbody>
+<tr><td>Website paid orders (27 Oct – 25 Nov)</td><td><b>0</b>. 10 orders bane, sab test/₹1–₹2 wale, cancelled ya failed</td><td>Checkout tak log aate hain (12 InitiateCheckout) par payment poora nahi hota. Sabse bada leak yahi hai.</td></tr>
+<tr><td>Meta "Purchase" event</td><td>6 purchase gine gaye, jabki asli paid order 0</td><td>Failed/cancelled orders ka thank-you page Purchase fire karta hai. Fix (WPCode snippet 5393) bana hai par <b>abhi inactive</b> hai.</td></tr>
+<tr><td>Google Ads "Purchase"</td><td>76 clicks par 106 purchase (12–25 Nov)</td><td>4 alag Purchase conversion actions + Page view primary par hain. Data bharosemand nahi.</td></tr>
+<tr><td>WhatsApp ads</td><td>₹10–12 per chat (58 + 22 chats)</td><td>Sabse sasta, asli signal. Wholesale ke liye isi channel par zor dena hai.</td></tr>
+<tr><td>Meta ad account</td><td>Balance ₹0, spending limit ₹5,466 poori bhar chuki</td><td>Koi ad deliver nahi ho raha. Paise daalo <b>aur</b> limit badhao.</td></tr>
+<tr><td>Naye Meta campaigns (26 Nov)</td><td>Brand, Sales, Lead (WhatsApp), Traffic: 5 Mukhi ₹1 video ke saath, status ACTIVE, ads review mein</td><td>Inhe <b>live na samjhein</b>. Balance aane tak koi delivery nahi hogi. Inme Lucky Draw ka koi zikr nahi hai.</td></tr>
+</tbody></table></div>
+
+<div class="callout stop"><strong>Launch se pehle in 6 cheezon ko theek karna zaroori hai</strong>
+<ol>
+<li><b>Payment flow:</b> Razorpay par ek asli UPI order (₹1 + ₹100) phone se poora karke dekho. Order 5390 (asli customer, Meta ad se aaya) ka payment complete nahi hua tha.</li>
+<li><b>Purchase tracking:</b> WPCode snippet 5393 Active karo. Google Ads mein sirf GA4 purchase Primary rakho (counting: One), baaki teen Purchase actions aur Page view ko Secondary karo.</li>
+<li><b>Shipping ka ek hi sach:</b> product page par "FREE delivery on UPI/Card" likha hai, checkout ₹100 leta hai, aur product description "₹100 Post / ₹150 courier" kehti hai. Brief ke hisaab se retail = ₹100/order. Teeno jagah ek hi line likho.</li>
+<li><b>Lucky Draw ka ek hi niyam:</b> product page abhi kehta hai ki gold coin tabhi milega jab kul 1 crore beads book honge. Brief mein ye shart nahi hai. Ek niyam chuno, legal se approve karao, phir site aur ads mein wahi likho.</li>
+<li><b>Daave (claims):</b> "Nepal ka original", "Lab certified", "ISO 9001:2015" wahi lines ads mein jaayein jinka document aapke paas ho. Mere banaye 5 Mukhi draft video aur Meta ad copy mein "Nepal ka original" likha hai. Origin ka saboot na ho to "Natural 5 Mukhi Rudraksha" kar do.</li>
+<li><b>"₹200 se ab ₹1":</b> aapke ek video mein ye line hai. Site par ₹200 ki koi keemat kabhi nahi rahi, isliye ye misleading price claim banega. Is line ko kisi ad mein mat lagao.</li>
+</ol></div>
+
+<!-- ===================== 1 ===================== -->
+<h2 id="arch"><span class="k">1</span>Campaign architecture</h2>
+<p>Ek offer, do kharidar, ek event. Retail website par payment karke khareedta hai. Wholesale WhatsApp par quote lekar khareedta hai. Lucky Draw dono ke liye ek alag, sirf jaankari dene wala layer hai, jo legal approval ke baad hi chalega.</p>
+<div class="tbl"><table>
+<thead><tr><th>Stream</th><th>Kaun</th><th>Kahan convert hota hai</th><th>Main metric</th><th>Abhi ka status</th></tr></thead>
+<tbody>
+<tr><td><b>R · Retail</b></td><td>Bhakt, parivaar, gift dene wale (1–108 daane)</td><td>kanhaasa.com product page → Razorpay</td><td>Cost per <b>paid</b> order (Woo status processing/completed)</td><td>Meta Sales ad set ₹600/din (bana hai, deliver nahi ho raha)</td></tr>
+<tr><td><b>W · Wholesale</b></td><td>Puja stores, mandir trust, mala banane wale, resellers, event organisers (1,000+ daane)</td><td>WhatsApp → quote → advance payment / bank transfer</td><td>Cost per <b>qualified</b> lead (qty ≥ 1,000 + city + GST/shop naam)</td><td>Abhi alag campaign nahi hai. Lead (WhatsApp) ₹100/din retail-wholesale dono le raha hai.</td></tr>
+<tr><td><b>B · Brand</b></td><td>Poora India, 25+</td><td>Reach / video views</td><td>CPM, ThruPlay rate</td><td>Brand ad set ₹100/din</td></tr>
+<tr><td><b>RT · Retargeting</b></td><td>Site visitors, video viewers, WA chatters</td><td>Site / WhatsApp</td><td>Paid orders</td><td>Abhi nahi. Audience 1,000+ hone par</td></tr>
+<tr><td><b>LD · Lucky Draw</b></td><td>Customers + free-entry participants</td><td>T&amp;C page, Live par draw</td><td>Sahi samajh, entries</td><td><b>Ruka hua</b>: legal review pending</td></tr>
+</tbody></table></div>
+
+<h3>Naming convention (har jagah yahi)</h3>
+<p class="prompt"><span class="lab">Format</span>KA | {Stream} | {Objective} | {Audience} | {Creative} | {YYMM}
+Example: KA | R | Sales-Purchase | IN-25+-AdvPlus | V01-PriceShock-9x16 | 2612
+UTM: utm_source=meta|google &amp; utm_medium=paid &amp; utm_campaign=shiv27_{stream} &amp; utm_content={ad.name}</p>
+
+<h3>Ek-line positioning</h3>
+<div class="grid2">
+<div class="card"><h4>Hindi</h4><p class="hi">इस महाशिवरात्रि, 5 मुखी रुद्राक्ष सिर्फ़ ₹1 प्रति दाना। एक दाना हो या दस हज़ार, रेट वही।</p></div>
+<div class="card"><h4>English</h4><p>This Maha Shivratri, 5 Mukhi Rudraksha at ₹1 a bead. One bead or ten thousand, the rate stays the same.</p></div>
+</div>
+<p class="small">Har ad ke neeche ye "fine-print" line zaroor ho: <span class="hi">"शिपिंग अलग: रिटेल ₹100 प्रति ऑर्डर · होलसेल ट्रांसपोर्ट मात्रा व शहर अनुसार · ऑफ़र 6 मार्च 2027 तक"</span> / "Shipping extra: retail ₹100 per order · wholesale transport by quantity and city · offer till 6 March 2027".</p>
+
+<!-- ===================== A ===================== -->
+<h2 id="creative"><span class="k">A</span>10 creative concepts</h2>
+<p>Har concept ke saath: insight (log kyon rukenge), headline, primary text, aur use kahan karna hai. Lucky Draw wale concepts (3 aur 9) legal approval ke baad hi chalenge.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>#</th><th>Concept</th><th>Insight</th><th>Headline (Hi / En)</th><th>Primary text</th><th>Stream</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>₹1 Price Shock</b></td><td>₹1 sunkar log rukte hain. Turant "shipping kitni?" ka jawab do, tabhi bharosa banta hai.</td><td class="hi">₹1 में 5 मुखी रुद्राक्ष. सच में.<br>5 Mukhi Rudraksha. ₹1. Really.</td><td>₹1 per bead. Shipping ₹100 per order, saaf-saaf. Ek daana lo ya 108, rate wahi. Offer 6 March 2027 tak.</td><td>R, B</td></tr>
+<tr><td>2</td><td><b>Shivratri Bhakti</b></td><td>Shivratri par log puja ki tayyari pehle se karte hain. Bhav ki baat karo, labh ka vaada nahi.</td><td class="hi">इस शिवरात्रि, शिव के नाम एक दाना<br>One bead for Shiva this Shivratri</td><td>Mahashivratri ki puja ke liye 5 Mukhi Rudraksha, sirf ₹1 prati daana. Har Har Mahadev.</td><td>B, R</td></tr>
+<tr><td>3</td><td><b>10 g Gold Coin Lucky Draw</b> <span class="chip r">legal ke baad</span></td><td>Inaam se dhyan khinchta hai, par galat vaada brand ko nuksaan deta hai. Saaf likho: sirf ek winner.</td><td class="hi">एक भाग्यशाली विजेता. 10 ग्राम सोने का सिक्का.<br>One winner. One 10 g gold coin.</td><td>Shivratri par LIVE draw. Sirf 1 eligible winner ko 10 g gold coin, jo tay jagah par khud aakar lena hoga. Pura niyam: kanhaasa.com/lucky-draw. Har kharidar nahi jeetega.</td><td>LD</td></tr>
+<tr><td>4</td><td><b>Retail: Apne liye ek daana</b></td><td>Pehli baar kharidne wala chhota shuru karna chahta hai.</td><td class="hi">शुरुआत एक दाने से<br>Start with a single bead</td><td>1 daana ₹1 + shipping ₹100. Ghar baithe UPI se order. 7 din return policy (shartein product page par).</td><td>R</td></tr>
+<tr><td>5</td><td><b>Wholesale Dealer</b></td><td>Dukaandar ka sawaal margin aur transport hai. Rate wahi ₹1, transport quantity ke hisaab se kam.</td><td class="hi">दुकानदार भाइयों के लिए: ₹1 रेट, होलसेल में भी<br>Dealers: ₹1 a bead, even in bulk</td><td>Puja store, mala maker, reseller? Wahi ₹1 per bead. Transport kharch quantity aur shehar ke hisaab se kam. WhatsApp par quote lo.</td><td>W</td></tr>
+<tr><td>6</td><td><b>Bulk Order (Temple / Event)</b></td><td>Mandir aur sanstha prasad/vitaran ke liye 1,008 ya 11,000 daane lete hain.</td><td class="hi">1008 दाने? 11,000? रेट वही ₹1<br>1,008 beads? 11,000? Still ₹1 each</td><td>Shivratri vitaran ya mandir seva ke liye bulk 5 Mukhi Rudraksha. Quantity batao, transport quote WhatsApp par.</td><td>W</td></tr>
+<tr><td>7</td><td><b>Parivaar</b></td><td>Ek order mein poore parivaar ke liye. ₹100 shipping zyada daanon mein bant jaata hai.</td><td class="hi">पूरे परिवार के लिए, एक ही ऑर्डर में<br>One order for the whole family</td><td>Maa, papa, bachchon ke liye 11 daane = ₹11 + ₹100 shipping. Ek parcel, sabke liye.</td><td>R</td></tr>
+<tr><td>8</td><td><b>Premium Craft</b></td><td>Sasta daam = sasta maal ka shak. Close-up texture aur haath ki chhanai dikhao.</td><td class="hi">दाम ₹1. देखभाल पूरी.<br>Priced at ₹1. Handled with care.</td><td>Har daana haath se chhaanta aur pack kiya jaata hai. Asli photo aur video product page par.</td><td>B, RT</td></tr>
+<tr><td>9</td><td><b>LIVE Draw Teaser</b> <span class="chip r">legal ke baad</span></td><td>Live event par aane ke liye date aur samay ka reminder chahiye.</td><td class="hi">6 मार्च, LIVE: विजेता की घोषणा<br>6 March, LIVE: the winner is named</td><td>Shivratri ki shaam Kanha ASA ke Facebook/Instagram/YouTube par LIVE draw. Kaun eligible hai: kanhaasa.com/lucky-draw.</td><td>LD</td></tr>
+<tr><td>10</td><td><b>Countdown</b></td><td>Deadline asli hai (6 March). Roz ghatti ginti action karwati hai.</td><td class="hi">शिवरात्रि में बस {N} दिन<br>{N} days to Shivratri</td><td>₹1 offer {N} din mein khatam. Shipping ₹100/order. Abhi book karo.</td><td>R, RT</td></tr>
+</tbody></table></div>
+
+<!-- ===================== B ===================== -->
+<h2 id="video"><span class="k">B</span>10 video ads</h2>
+<p>4 short (10–15s), 3 medium (20–30s), 3 long (45–60s). Format: 9:16 master, 4:5 aur 1:1 crop. Safe zone: upar 250 px aur neeche 340 px mein text mat rakho (Reels UI wahan aata hai).</p>
+<div class="callout warn"><strong>AI prompts ke liye niyam</strong>Rudraksha ka product shot AI se mat banwao. Asli 5 Mukhi bead (5 seedhi dhaariyan, bhura, khurdura texture) aapki apni photo/video se aaye. AI sirf background, mahaul, haath aur props ke liye ho. Har AI video prompt mein ye line lagao: <i>"Use the supplied product reference for the bead; do not alter its shape, number of lines or texture."</i> Saath hi Meta ki "AI info" label setting on rakho.</div>
+
+<!-- V1 -->
+<div class="vid">
+<div class="vh"><h3>V1 · ₹1 Price Shock</h3><span class="chip">12 s · R / B</span></div>
+<p><b>Hook (0–3s):</b> Haath mein ek ₹1 ka sikka, sikka palat'ta hai aur 5 Mukhi daana ban jaata hai. Text: <span class="hi">"₹1 = 5 मुखी रुद्राक्ष"</span></p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–3s</td><td>Sikka → daana (asli bead footage par match cut)</td><td class="hi">₹1 = 5 मुखी रुद्राक्ष</td></tr>
+<tr><td>3–7s</td><td>Macro: daane ki 5 dhaariyan, ungli se ghumaya</td><td class="hi">1 दाना हो या 1008 · रेट ₹1</td></tr>
+<tr><td>7–10s</td><td>Phone par kanhaasa.com product page, "Add to cart"</td><td>Shipping ₹100 / order</td></tr>
+<tr><td>10–12s</td><td>Logo end card, blue/white/gold</td><td>kanhaasa.com · 6 March 2027 tak</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image (end card bg)</span>Premium Indian e-commerce end card, deep royal blue gradient background with soft white light, thin gold border line, subtle trishul watermark at 8% opacity, empty centre space for logo and text, clean, minimal, high-end, 9:16, no text<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video (transition)</span>Macro shot, a shiny Indian one-rupee coin spins on a white marble surface under soft morning light, as it slows it morph-cuts into the supplied 5 Mukhi Rudraksha bead (use reference, do not alter shape, lines or texture), shallow depth of field, 4 seconds, 9:16, realistic<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">एक रुपया… और 5 मुखी रुद्राक्ष। एक दाना लें या एक हज़ार आठ, रेट वही ₹1। शिपिंग ₹100 प्रति ऑर्डर। ऑफ़र 6 मार्च तक। kanhaasa.com</p></div><div><h4>English VO</h4><p>One rupee. One 5 Mukhi Rudraksha. Take one bead or a thousand and eight, the rate stays ₹1. Shipping ₹100 per order. Offer till 6 March. kanhaasa.com</p></div></div>
+<p><b>Music/SFX:</b> sikke ki "ting", phir halki damru beat (90 bpm), end par ghanti. <b>CTA:</b> Shop Now → product page.</p>
+</div>
+
+<!-- V2 -->
+<div class="vid">
+<div class="vh"><h3>V2 · Shivratri Bhakti</h3><span class="chip">15 s · B / R</span></div>
+<p><b>Hook (0–3s):</b> Andhere mandir mein diya jalta hai, jal Shivling par girta hai. Text: <span class="hi">"महाशिवरात्रि 2027"</span></p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–3s</td><td>Diya + jalabhishek (AI ya stock)</td><td class="hi">महाशिवरात्रि · 6 मार्च 2027</td></tr>
+<tr><td>3–8s</td><td>Thali mein asli 5 Mukhi daane, bel patra ke saath</td><td class="hi">पूजा के लिए 5 मुखी रुद्राक्ष</td></tr>
+<tr><td>8–12s</td><td>Haath daana uthata hai, pranaam</td><td class="hi">सिर्फ़ ₹1 प्रति दाना</td></tr>
+<tr><td>12–15s</td><td>End card</td><td>kanhaasa.com · Shipping ₹100/order</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>Ancient stone Shiva temple interior at dusk, black stone Shivling with fresh bel leaves and white flowers, brass diya flame glowing warm, soft incense smoke, cinematic, devotional, photorealistic, empty brass plate in foreground for product placement, 9:16, no text, no people faces<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>Slow push-in, water poured from a copper lota gently flows over a black stone Shivling, a brass diya flickers beside it, incense smoke drifts, warm low light, reverent mood, 4 seconds, 9:16, photorealistic, no text<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">इस महाशिवरात्रि, अपनी पूजा में जोड़िए 5 मुखी रुद्राक्ष। सिर्फ़ ₹1 प्रति दाना। हर हर महादेव।</p></div><div><h4>English VO</h4><p>This Maha Shivratri, add a 5 Mukhi Rudraksha to your puja. Just ₹1 a bead. Har Har Mahadev.</p></div></div>
+<p><b>Music/SFX:</b> "Om Namah Shivaya" ka dheema drone (royalty-free), shankh 0s par, ghanti 12s par. <b>CTA:</b> Shop Now.</p>
+</div>
+
+<!-- V3 -->
+<div class="vid">
+<div class="vh"><h3>V3 · Retail: Ek daane se shuruaat</h3><span class="chip">15 s · R</span></div>
+<p><b>Hook (0–3s):</b> Ek ladki doosre haath mein ek daana rakhti hai: <span class="hi">"मेरा पहला रुद्राक्ष, ₹1 में"</span></p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–3s</td><td>Close-up haath, ek daana</td><td class="hi">पहला रुद्राक्ष? ₹1 से शुरू</td></tr>
+<tr><td>3–9s</td><td>Phone par order: quantity 1 → checkout → UPI</td><td>₹1 + ₹100 shipping = ₹101</td></tr>
+<tr><td>9–13s</td><td>Darwaze par parcel, khulta hai</td><td>Prepaid · 7-day return (shartein lagu)</td></tr>
+<tr><td>13–15s</td><td>End card</td><td>kanhaasa.com</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>Bright modern Indian apartment doorway, young woman in kurta receiving a small white and blue branded parcel from a courier, natural daylight, candid, realistic, shallow depth of field, 9:16, no logos, no text<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>Close-up of a woman's hands opening a small white box lined with blue tissue on a wooden table, she lifts out a small cloth pouch, natural window light, gentle smile, realistic, 5 seconds, 9:16, do not generate the bead (insert real product shot in edit)<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">पहला रुद्राक्ष लेना है? एक दाने से शुरू कीजिए। ₹1 का दाना, ₹100 शिपिंग। UPI से ऑर्डर, घर पर डिलीवरी।</p></div><div><h4>English VO</h4><p>Buying your first Rudraksha? Start with one bead. ₹1 for the bead, ₹100 shipping. Pay by UPI, delivered home.</p></div></div>
+<p><b>Music/SFX:</b> halki flute + tabla loop, UPI "success" sound 8s par. <b>CTA:</b> Shop Now.</p>
+</div>
+
+<!-- V4 -->
+<div class="vid">
+<div class="vh"><h3>V4 · Countdown</h3><span class="chip">10 s · R / RT</span></div>
+<p><b>Hook (0–3s):</b> Bada ginti number <span class="hi">"30 दिन"</span> ek daane ke peeche se aata hai. (Har hafte number badlo: 90, 60, 30, 14, 7, 3, 1.)</p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–3s</td><td>Number + daana, blue background</td><td class="hi">शिवरात्रि में {N} दिन</td></tr>
+<tr><td>3–7s</td><td>Daanon ka dher, slow pan</td><td class="hi">₹1 ऑफ़र 6 मार्च को ख़त्म</td></tr>
+<tr><td>7–10s</td><td>End card</td><td>Book now · kanhaasa.com</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>Minimal premium background, deep blue to navy gradient, soft gold rim light from the right, a single empty white pedestal in the centre lower third, large empty space above for a countdown number, 9:16, no text<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>Slow 3-second camera glide across a soft-focus pile of natural brown Rudraksha beads on a navy velvet cloth, gold bokeh lights in background, premium, realistic, 9:16 (replace with real bead footage if the AI alters bead shape)<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">शिवरात्रि में बस {N} दिन। ₹1 का ऑफ़र 6 मार्च को ख़त्म। अभी बुक करें।</p></div><div><h4>English VO</h4><p>Only {N} days to Shivratri. The ₹1 offer ends on 6 March. Book now.</p></div></div>
+<p><b>Music/SFX:</b> tick-tock + damru, har number par ghanti. <b>CTA:</b> Shop Now (retargeting audiences par).</p>
+</div>
+
+<!-- V5 -->
+<div class="vid">
+<div class="vh"><h3>V5 · Wholesale Dealer</h3><span class="chip">25 s · W</span></div>
+<p><b>Hook (0–3s):</b> Puja store ka maalik counter par: <span class="hi">"₹1 रेट… होलसेल में भी?"</span></p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–3s</td><td>Dukaandar phone par ad dekhta hai, hairaan</td><td class="hi">होलसेल में भी ₹1?</td></tr>
+<tr><td>3–9s</td><td>Bori/dabbon mein ginti wale packet (1,000 ke packet)</td><td class="hi">हाँ। रिटेल और होलसेल, दोनों का रेट ₹1 प्रति दाना</td></tr>
+<tr><td>9–15s</td><td>Map par India, alag shehron tak tempo/parcel</td><td class="hi">ट्रांसपोर्ट ख़र्च: मात्रा और शहर अनुसार कम</td></tr>
+<tr><td>15–21s</td><td>WhatsApp chat screen: "Quantity: 10,000, City: Indore"</td><td class="hi">मात्रा + शहर भेजें, क्वोट पाएँ</td></tr>
+<tr><td>21–25s</td><td>End card, WhatsApp button</td><td>WhatsApp: 91318 05622</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>Traditional Indian puja samagri shop counter, middle-aged shopkeeper in shirt looking at a smartphone with a surprised expression, shelves with brass items, incense packets and flower garlands behind, warm tube light, realistic, 9:16, no readable brand names, no text<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>Hands stack small sealed transparent packets on a wooden counter, each packet labelled with a plain white sticker, camera dollies left to show cardboard cartons being taped for shipping, warm godown light, realistic, 6 seconds, 9:16, do not show bead close-ups (use real footage)<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">दुकानदार भाइयों, ये ऑफ़र आपके लिए भी है। 5 मुखी रुद्राक्ष, होलसेल में भी ₹1 प्रति दाना। ट्रांसपोर्ट ख़र्च मात्रा और शहर के हिसाब से कम। व्हाट्सऐप पर मात्रा और शहर भेजिए, क्वोट पाइए।</p></div><div><h4>English VO</h4><p>Shop owners, this offer is for you too. 5 Mukhi Rudraksha at ₹1 a bead, even in bulk. Transport cost comes down with quantity and city. Send your quantity and city on WhatsApp for a quote.</p></div></div>
+<p><b>Music/SFX:</b> bazaar ki halki awaaz, dhol loop, WhatsApp notification 15s par. <b>CTA:</b> Send WhatsApp Message.</p>
+</div>
+
+<!-- V6 -->
+<div class="vid">
+<div class="vh"><h3>V6 · Mandir / Bulk Vitaran</h3><span class="chip">30 s · W</span></div>
+<p><b>Hook (0–3s):</b> Mandir ke aangan mein 1,008 daanon ka thaal: <span class="hi">"1008 दाने, ₹1 प्रति दाना"</span></p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–3s</td><td>Bada pital ka thaal daanon se bhara</td><td class="hi">1008 दाने · ₹1 प्रति दाना</td></tr>
+<tr><td>3–10s</td><td>Trust sadasya list dekhte hain: "Shivratri vitaran"</td><td class="hi">शिवरात्रि वितरण? मंदिर सेवा?</td></tr>
+<tr><td>10–18s</td><td>Bhakton ko ek-ek daana diya jaata hai (AI, chehre door se)</td><td class="hi">हर भक्त को एक दाना</td></tr>
+<tr><td>18–25s</td><td>WhatsApp quote screen</td><td class="hi">मात्रा + शहर भेजें</td></tr>
+<tr><td>25–30s</td><td>End card</td><td>WhatsApp 91318 05622 · Offer till 6 March 2027</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>Courtyard of a North Indian Shiva temple during festival evening, marigold garlands, devotees in a queue receiving prasad from a volunteer, large brass plate in the foreground left empty for product compositing, warm lamps, wide shot, faces not in focus, photorealistic, 9:16, no text<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>Wide slow pan of a festive temple courtyard at dusk, rows of lit diyas, marigold decorations, soft crowd movement, volunteers handing small items to devotees, cinematic, warm, 6 seconds, 9:16, photorealistic, no text<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">मंदिर में शिवरात्रि वितरण की तैयारी? 1008 हों या 11,000, 5 मुखी रुद्राक्ष ₹1 प्रति दाना। ट्रांसपोर्ट क्वोट के लिए व्हाट्सऐप पर मात्रा और शहर भेजें।</p></div><div><h4>English VO</h4><p>Planning a Shivratri distribution at your temple? 1,008 beads or 11,000, 5 Mukhi Rudraksha is ₹1 a bead. Send quantity and city on WhatsApp for a transport quote.</p></div></div>
+<p><b>Music/SFX:</b> mandir ki ghantiyan, bhajan instrumental. <b>CTA:</b> Send WhatsApp Message.</p>
+</div>
+
+<!-- V7 -->
+<div class="vid">
+<div class="vh"><h3>V7 · Parivaar</h3><span class="chip">30 s · R</span></div>
+<p><b>Hook (0–3s):</b> Dadi bachche ki hatheli par daana rakhti hain. Text: <span class="hi">"एक ऑर्डर, पूरे परिवार के लिए"</span></p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–3s</td><td>Dadi → pota, hatheli par daana</td><td class="hi">पूरे परिवार के लिए</td></tr>
+<tr><td>3–12s</td><td>Ghar ki puja, parivaar saath</td><td class="hi">महाशिवरात्रि की पूजा</td></tr>
+<tr><td>12–22s</td><td>Beta phone par 11 daane order karta hai</td><td>11 × ₹1 + ₹100 shipping = ₹111</td></tr>
+<tr><td>22–30s</td><td>End card</td><td>kanhaasa.com</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>Warm Indian joint family at a home puja corner on Maha Shivratri evening, grandmother in white saree, parents and two children sitting on the floor, brass diya and small Shiva idol, soft golden light, candid, photorealistic, 9:16, no text<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>An elderly Indian grandmother gently places a small object in her grandson's open palm, both smile, home puja corner with diyas in the background, warm light, slow motion, 5 seconds, 9:16, photorealistic (composite real bead in edit)<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">इस शिवरात्रि, पूरे परिवार के लिए एक ही ऑर्डर। 11 दाने, ₹11। शिपिंग ₹100, एक ही पार्सल में। kanhaasa.com पर ऑर्डर करें।</p></div><div><h4>English VO</h4><p>This Shivratri, one order for the whole family. 11 beads for ₹11. Shipping ₹100, all in one parcel. Order on kanhaasa.com.</p></div></div>
+<p><b>Music/SFX:</b> sitar + halka santoor, ghar ka mahaul. <b>CTA:</b> Shop Now.</p>
+</div>
+
+<!-- V8 -->
+<div class="vid">
+<div class="vh"><h3>V8 · Premium Craft (brand film)</h3><span class="chip">45 s · B</span></div>
+<p><b>Hook (0–3s):</b> Extreme macro, daane ki dhaari par roshni chalti hai. Text: <span class="hi">"हर दाना, हाथ से चुना"</span> (ye tabhi likhein jab aap sach mein haath se chhaant'te hon)</p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–6s</td><td>Macro texture, gold light sweep</td><td class="hi">हर दाना, हाथ से चुना</td></tr>
+<tr><td>6–16s</td><td>Kaarigar ki table: chhanai, saaf karna (asli footage)</td><td>Sorted · Cleaned · Packed</td></tr>
+<tr><td>16–28s</td><td>Blue-white packing, gold seal sticker</td><td>Kanha ASA</td></tr>
+<tr><td>28–38s</td><td>Customer ke haath mein daana, mandir ka mahaul</td><td class="hi">महाशिवरात्रि 2027</td></tr>
+<tr><td>38–45s</td><td>Offer end card</td><td>₹1 / bead · Shipping ₹100 · kanhaasa.com</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>Luxury product photography set, matte navy blue backdrop, single white marble plinth, soft gold rim light, subtle reflection, generous negative space on top for typography, premium jewellery-ad aesthetic, 4:5, no product, no text<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>Slow cinematic light sweep across a matte navy backdrop and white marble plinth, gold particles float in the air, 6 seconds, 9:16, premium, place the real bead footage on the plinth in post<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">रुद्राक्ष सिर्फ़ एक दाना नहीं, आस्था है। कान्हा ASA में हर दाना देखा, साफ़ किया और संभालकर पैक किया जाता है। इस महाशिवरात्रि, 5 मुखी रुद्राक्ष सिर्फ़ ₹1 प्रति दाना। शिपिंग ₹100 प्रति ऑर्डर।</p></div><div><h4>English VO</h4><p>A Rudraksha is more than a bead, it is faith. At Kanha ASA every bead is checked, cleaned and packed with care. This Maha Shivratri, 5 Mukhi Rudraksha at ₹1 a bead. Shipping ₹100 per order.</p></div></div>
+<p><b>Music/SFX:</b> cinematic strings + tanpura, ant mein shankh. <b>CTA:</b> Learn More → product page.</p>
+</div>
+
+<!-- V9 -->
+<div class="vid">
+<div class="vh"><h3>V9 · Lucky Draw explainer</h3><span class="chip">50 s · LD</span> <span class="chip r">legal approval ke baad</span></div>
+<p><b>Hook (0–3s):</b> Ek band dibba khulta hai, andar 10 g sone ka sikka. Text: <span class="hi">"एक विजेता. 10 ग्राम सोना."</span></p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–5s</td><td>Gold coin reveal (render, "representational" label)</td><td class="hi">एक विजेता · 10 ग्राम सोने का सिक्का</td></tr>
+<tr><td>5–15s</td><td>Kaise judein: kharid ya free entry form</td><td class="hi">कैसे जुड़ें: योग्य ख़रीद या मुफ़्त एंट्री फ़ॉर्म</td></tr>
+<tr><td>15–25s</td><td>6 March LIVE ka visual: laptop par random draw tool, gawah</td><td class="hi">6 मार्च, LIVE ड्रॉ · स्वतंत्र गवाह के सामने</td></tr>
+<tr><td>25–35s</td><td>Winner verification: ID check</td><td class="hi">विजेता की पहचान व पात्रता जाँच</td></tr>
+<tr><td>35–45s</td><td>Collection: tay jagah par khud aakar</td><td class="hi">सिक्का सिर्फ़ ख़ुद आकर लेना होगा · कूरियर नहीं</td></tr>
+<tr><td>45–50s</td><td>End card</td><td class="hi">हर प्रतिभागी नहीं जीतेगा · पूरे नियम: kanhaasa.com/lucky-draw</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>A single plain 24k gold coin with no text or symbols, resting in an open navy velvet box, soft spotlight, dark blue background, realistic, premium, 4:5, label "representational image" to be added in edit<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>Close-up of a navy velvet box lid slowly opening to reveal a plain gold coin catching a soft spotlight, dust particles in light, 4 seconds, 9:16, realistic, no text, no logos<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">इस महाशिवरात्रि कान्हा ASA का लकी ड्रॉ। सिर्फ़ एक योग्य विजेता को मिलेगा 10 ग्राम सोने का सिक्का। योग्य ख़रीद या मुफ़्त एंट्री फ़ॉर्म से जुड़ें। 6 मार्च को LIVE ड्रॉ होगा। विजेता की पहचान जाँची जाएगी और सिक्का तय जगह पर ख़ुद आकर लेना होगा, कूरियर से नहीं भेजा जाएगा। हर प्रतिभागी नहीं जीतेगा। पूरे नियम वेबसाइट पर पढ़ें।</p></div><div><h4>English VO</h4><p>Kanha ASA's Maha Shivratri Lucky Draw. Only one eligible winner receives a 10 gram gold coin. Enter through a qualifying purchase or the free entry form. The draw happens LIVE on 6 March. The winner's identity is verified and the coin must be collected in person at an agreed place. It is not sent by courier. Not every participant will win. Read the full rules on our website.</p></div></div>
+<p><b>Music/SFX:</b> suspense pad, sikke ki chamak par "shimmer". <b>CTA:</b> Learn More → /lucky-draw (T&amp;C page).</p>
+</div>
+
+<!-- V10 -->
+<div class="vid">
+<div class="vh"><h3>V10 · LIVE Draw teaser + full offer recap</h3><span class="chip">60 s · LD / R</span> <span class="chip r">legal approval ke baad</span></div>
+<p><b>Hook (0–3s):</b> Red "LIVE" badge, calendar par 6 March gol ghera. Text: <span class="hi">"6 मार्च · LIVE"</span></p>
+<div class="tbl"><table><thead><tr><th>Samay</th><th>Scene</th><th>On-screen text</th></tr></thead><tbody>
+<tr><td>0–5s</td><td>LIVE badge, calendar</td><td class="hi">महाशिवरात्रि की शाम · LIVE</td></tr>
+<tr><td>5–20s</td><td>Offer recap: ₹1, retail = wholesale, shipping</td><td class="hi">₹1 प्रति दाना · रिटेल ₹100 शिपिंग · होलसेल ट्रांसपोर्ट क्वोट</td></tr>
+<tr><td>20–35s</td><td>Lucky Draw rules (V9 jaise, chhota)</td><td class="hi">1 विजेता · 10 ग्राम सोना · मुफ़्त एंट्री भी</td></tr>
+<tr><td>35–50s</td><td>Kahan dekhein: FB, Instagram, YouTube logo nahi, sirf "Kanha ASA page"</td><td>Time: {HH:MM} IST</td></tr>
+<tr><td>50–60s</td><td>End card</td><td class="hi">हर प्रतिभागी नहीं जीतेगा · नियम: kanhaasa.com/lucky-draw</td></tr>
+</tbody></table></div>
+<div class="prompt"><span class="lab">AI image</span>Festive studio set for a live streaming event, navy blue backdrop with warm gold string lights, a wooden table with a laptop and a glass bowl, empty chairs for host and witness, soft key light, realistic, 16:9 and 9:16 versions, no text<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">AI video</span>Slow dolly in on a festive live-stream studio table with a laptop showing a blurred spinning-name screen, gold string lights bokeh behind, 5 seconds, 9:16, realistic, no readable names, no text<button class="copy" type="button">Copy</button></div>
+<div class="vo"><div><h4>Hindi VO</h4><p class="hi">महाशिवरात्रि की शाम, कान्हा ASA के पेज पर LIVE जुड़िए। 5 मुखी रुद्राक्ष ₹1 प्रति दाना, रिटेल और होलसेल दोनों के लिए। उसी LIVE में होगा लकी ड्रॉ, जिसमें सिर्फ़ एक योग्य विजेता को 10 ग्राम सोने का सिक्का मिलेगा। मुफ़्त एंट्री का विकल्प भी है। सिक्का तय जगह पर ख़ुद आकर लेना होगा। पूरे नियम kanhaasa.com पर।</p></div><div><h4>English VO</h4><p>On Maha Shivratri evening, join Kanha ASA LIVE. 5 Mukhi Rudraksha at ₹1 a bead, for retail and wholesale. In the same LIVE we run the Lucky Draw, where only one eligible winner gets a 10 gram gold coin. A free entry option is available. The coin is collected in person at an agreed place. Full rules on kanhaasa.com.</p></div></div>
+<p><b>Music/SFX:</b> energetic dhol build-up, LIVE badge par "beep". <b>CTA:</b> Learn More / Get Reminder (Meta event reminder ad).</p>
+</div>
+
+<!-- ===================== C ===================== -->
+<h2 id="image">C · 10 image ads</h2>
+<p>Palette: blue <span class="chip">#1D4F91</span> white, green <span class="chip g">#2B7A57</span>, gold accent <span class="chip y">#A8791F</span>. Bead ki asli photo composite karo. AI sirf set aur background banaye. Har prompt ke aage ye line jodo: <i>"Leave the product area empty for compositing; leave clear space for headline and logo; no text, no watermark."</i></p>
+<div class="grid2">
+<div class="card"><h4>I1 · ₹1 Shock (4:5)</h4><p>Headline: <span class="hi">₹1 में 5 मुखी रुद्राक्ष</span> · Sub: Shipping ₹100/order</p><div class="prompt">Premium e-commerce hero, clean white seamless background with a soft blue gradient at the bottom, single white round plinth centred in lower half with gentle shadow, gold thin circle ring floating behind the plinth, top 40% empty for typography, studio softbox light, 4:5<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I2 · Shivratri Thali (1:1)</h4><p>Headline: <span class="hi">महाशिवरात्रि पूजा के लिए</span></p><div class="prompt">Top-down flat lay on dark slate, brass puja thali with bel leaves, white dhatura flowers, small copper lota and diya, empty circular space in the thali centre for product, left third empty for text, warm natural light, photorealistic, 1:1<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I3 · Same Rate Retail = Wholesale (4:5)</h4><p>Headline: <span class="hi">1 दाना = ₹1 · 10,000 दाने = ₹1/दाना</span></p><div class="prompt">Split composition: left half white background with one small empty pedestal, right half blue background with a neat stack of sealed transparent packets in a cardboard carton, thin gold divider line, studio light, realistic, 4:5<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I4 · Dealer (1.91:1 + 1:1)</h4><p>Headline: Dealers: ₹1 a bead, transport quote on WhatsApp</p><div class="prompt">Indian puja samagri shop interior, wooden shelves with brass items and incense, empty glass counter top in foreground for product composite, warm light, shallow depth of field, no faces, no brand names, 1.91:1<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I5 · Bulk 1008 (4:5)</h4><p>Headline: <span class="hi">1008 दाने · मंदिर वितरण</span></p><div class="prompt">Large polished brass plate on a temple marble floor with marigold petals around the rim, plate left empty for compositing beads, diyas glowing in soft focus behind, warm festive light, photorealistic, 4:5<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I6 · Family (4:5)</h4><p>Headline: <span class="hi">पूरे परिवार के लिए एक ऑर्डर</span></p><div class="prompt">Indian family hands (grandparent, parent, child) reaching toward the centre of a wooden table with a small empty cloth pouch, home puja background blurred, golden hour light, candid, photorealistic, 4:5<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I7 · Premium Macro (1:1)</h4><p>Headline: <span class="hi">दाम ₹1 · देखभाल पूरी</span></p><div class="prompt">Luxury jewellery-style set, matte navy backdrop, single white marble cube, gold rim light from the left, subtle reflection, large negative space top-right for typography, 1:1, product composited later<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I8 · Countdown (9:16 Story)</h4><p>Headline: <span class="hi">शिवरात्रि में {N} दिन</span></p><div class="prompt">Vertical story background, deep blue to navy gradient, soft gold light leak top-right, faint trishul outline at 6% opacity bottom-right, empty centre for a large countdown number, 9:16<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I9 · Lucky Draw (4:5) <span class="chip r">legal ke baad</span></h4><p>Headline: <span class="hi">1 विजेता · 10 ग्राम सोने का सिक्का</span> · Fine print: <span class="hi">हर प्रतिभागी नहीं जीतेगा · सिक्का ख़ुद आकर लेना होगा · नियम लागू</span></p><div class="prompt">Plain gold coin without any text or symbol in an open navy velvet box on a white marble surface, soft spotlight, blue and white background, premium, realistic, top 35% empty for headline, bottom 15% empty for fine print, 4:5<button class="copy" type="button">Copy</button></div></div>
+<div class="card"><h4>I10 · LIVE Draw date (1:1) <span class="chip r">legal ke baad</span></h4><p>Headline: <span class="hi">6 मार्च · LIVE लकी ड्रॉ</span></p><div class="prompt">Festive live-event poster background, navy blue with warm gold bokeh lights, empty red rounded badge shape top-left for "LIVE", empty centre for date typography, 1:1, no text<button class="copy" type="button">Copy</button></div></div>
+</div>
+
+<!-- ===================== D ===================== -->
+<h2 id="meta"><span class="k">D</span>Meta Ads setup</h2>
+<div class="callout"><strong>Abhi account mein kya bana hai (26 Nov)</strong>Brand ₹100, Sales ₹600, Lead-WhatsApp ₹100, Traffic ₹100 aur purana 7 Mukhi Sales ₹100. Sab ACTIVE hain, lekin balance ₹0 hone se deliver nahi ho rahe. Neeche ka structure target setup hai. Pehle 7 din ka plan section I mein hai.</div>
+<div class="tbl"><table>
+<thead><tr><th>Campaign</th><th>Objective · Optimisation</th><th>Ad sets / audience</th><th>Placements</th><th>Creatives</th><th>CTA</th></tr></thead>
+<tbody>
+<tr><td><b>KA | B | Awareness | 2612</b></td><td>Awareness · Reach (cap 2/7 din) aur ThruPlay</td><td>B1: India 25–60, Hindi + English speakers, interests Spirituality, Hinduism, Mahashivratri, Puja<br>B2: Advantage+ audience (open)</td><td>Reels, Stories, Feed (FB + IG)</td><td>V2, V8, I2, I7</td><td>Learn More</td></tr>
+<tr><td><b>KA | R | Sales-Purchase | 2612</b></td><td>Sales · Purchase (pixel 436830344164564) <i>sirf tab jab purchase fix live ho</i>. Tab tak: Add to Cart</td><td>R1: Advantage+ audience, India 25+<br>R2: Interest stack: Rudraksha, Astrology, Puja, Spiritual jewellery · age 28–60</td><td>Advantage+ placements</td><td>V1, V3, V7, I1, I6</td><td>Shop Now</td></tr>
+<tr><td><b>KA | W | Leads-WhatsApp | 2612</b></td><td>Engagement → Messaging apps → WhatsApp · Conversations</td><td>W1: Business owners, small business, retail, puja items, India 25–60<br>W2: Tier 2–3 cities (Varanasi, Ujjain, Haridwar, Nashik, Puri, Madurai, Guwahati…) radius 40 km<br>W3: Lookalike 1% of WA chatters (jab 100+ ho jaayein)</td><td>Feed, Reels, WhatsApp Status</td><td>V5, V6, I3, I4, I5</td><td>Send WhatsApp Message (pre-filled: "Wholesale quote chahiye")</td></tr>
+<tr><td><b>KA | RT | Sales | 2612</b></td><td>Sales · Purchase (ya ATC jab tak fix nahi)</td><td>RT1: Site visitors 30d, minus purchasers 30d<br>RT2: Video 50% viewers 30d<br>RT3: WA chatters 30d (no order)<br>Start jab audience 1,000+</td><td>Feed, Stories, Reels</td><td>V4 countdown, I8, I7</td><td>Shop Now</td></tr>
+<tr><td><b>KA | LD | Awareness | 2702</b> <span class="chip r">legal ke baad</span></td><td>Awareness · Reach; LIVE ke liye Engagement · Event reminder</td><td>Saare past purchasers + WA chatters + video viewers; broad India 25+</td><td>Feed, Reels, Stories</td><td>V9, V10, I9, I10</td><td>Learn More → /lucky-draw</td></tr>
+</tbody></table></div>
+<h4>Meta ad copy (primary text, ready to paste)</h4>
+<div class="grid2">
+<div class="prompt"><span class="lab">Retail · Hindi</span>🔱 महाशिवरात्रि स्पेशल
+5 मुखी रुद्राक्ष सिर्फ़ ₹1 प्रति दाना।
+एक दाना लें या 108, रेट वही ₹1।
+📦 शिपिंग ₹100 प्रति ऑर्डर · प्रीपेड
+⏳ ऑफ़र 6 मार्च 2027 तक
+👉 kanhaasa.com<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">Retail · English</span>🔱 Maha Shivratri Special
+5 Mukhi Rudraksha at just ₹1 a bead.
+Take 1 or 108, the rate stays ₹1.
+📦 Shipping ₹100 per order · prepaid
+⏳ Offer ends 6 March 2027
+👉 kanhaasa.com<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">Wholesale · Hindi</span>दुकानदार, मंदिर ट्रस्ट और रीसेलर ध्यान दें 🙏
+5 मुखी रुद्राक्ष होलसेल में भी ₹1 प्रति दाना।
+ट्रांसपोर्ट ख़र्च मात्रा और शहर के हिसाब से कम।
+व्हाट्सऐप पर भेजें: मात्रा + शहर, क्वोट पाएँ।
+ऑफ़र 6 मार्च 2027 तक।<button class="copy" type="button">Copy</button></div>
+<div class="prompt"><span class="lab">Wholesale · English</span>Shop owners, temple trusts and resellers 🙏
+5 Mukhi Rudraksha at ₹1 a bead, even in bulk.
+Transport cost comes down with quantity and city.
+Send quantity + city on WhatsApp for a quote.
+Offer till 6 March 2027.<button class="copy" type="button">Copy</button></div>
+</div>
+<p class="small">Meta policy: "Rudraksha se dhan/rog/shanti milegi" jaise daave mat likho (health/financial claims). Lucky Draw ads mein Meta ki promotion policy ke hisaab se official rules ka link aur ye line zaroori hai: "This promotion is not sponsored, endorsed or administered by Meta."</p>
+
+<!-- ===================== E ===================== -->
+<h2 id="google"><span class="k">E</span>Google Ads setup</h2>
+<div class="callout warn"><strong>Pehle conversion tracking theek karo</strong>Account mein abhi 4 Purchase actions hain: "Purchase (kanhaasa.com)", "Purchase tag", "1 mukhi kaju" aur "kanha asa (web) purchase" (GA4). Pehle teen URL ke hisaab se gine jaate hain aur counting "Many" par hai. Inhe Remove ya Secondary karo. Sirf GA4 purchase Primary rakho (counting One, value = order total). Page view, "products" aur 7 Mukhi product-page wale actions bhi Secondary. Naya Primary action: <b>"WhatsApp click – Wholesale"</b> (KA Track snippet ka <code>generate_lead</code> event, GA4 se import).</div>
+<div class="tbl"><table>
+<thead><tr><th>Campaign</th><th>Type · Bidding</th><th>Budget (start)</th><th>Landing</th></tr></thead>
+<tbody>
+<tr><td><b>KA | R | Search-5Mukhi-HighIntent</b></td><td>Search · Maximize clicks (CPC cap ₹8) → Max conversions jab 30 asli purchases ho jaayein</td><td>₹100/din (abhi wala "7 Mukhi Search" ₹100 ka budget ise do)</td><td>Retail page</td></tr>
+<tr><td><b>KA | R | Shopping-5Mukhi</b></td><td>Standard Shopping (abhi wala), product group sirf 5 Mukhi ₹1 · Max clicks, CPC cap ₹5</td><td>₹150/din (abhi jaisa)</td><td>Product page</td></tr>
+<tr><td><b>KA | W | Search-Wholesale-Leads</b></td><td>Search · Manual CPC ₹10, call asset + WhatsApp link</td><td>₹100/din (Day 8 se, test results ke baad)</td><td>Wholesale page</td></tr>
+</tbody></table></div>
+<h3>Keywords</h3>
+<div class="grid2">
+<div class="card"><h4>Retail (phrase + exact)</h4><p>"5 mukhi rudraksha", [5 mukhi rudraksha price], "panchmukhi rudraksha", [panch mukhi rudraksha online], "5 mukhi rudraksha buy online", "original 5 mukhi rudraksha" (ad mein "original" tabhi likho jab saboot ho), "rudraksha for mahashivratri", <span class="hi">"पंचमुखी रुद्राक्ष"</span>, <span class="hi">"5 मुखी रुद्राक्ष"</span>, "rudraksha 1 rupee"</p></div>
+<div class="card"><h4>Wholesale (phrase + exact)</h4><p>"rudraksha wholesale", "5 mukhi rudraksha wholesale", "rudraksha wholesale price", "rudraksha bulk", "rudraksha beads wholesale supplier", "rudraksha supplier india", "rudraksha for temple distribution", "puja samagri wholesale rudraksha", <span class="hi">"रुद्राक्ष होलसेल"</span></p></div>
+</div>
+<h4>Negative keywords (account level)</h4>
+<p class="prompt">free, download, pdf, wallpaper, images, photo, drawing, png, meaning, benefits pdf, story, katha, mantra mp3, song, plant, tree, seeds, sapling, how to grow, job, jobs, salary, course, fake test, ek mukhi, 1 mukhi, gauri shankar, 14 mukhi, ganesh rudraksha, amazon, flipkart, meesho, isha, rudra centre, near me (sirf retail campaign mein)<button class="copy" type="button">Copy</button></p>
+<h3>Responsive Search Ads (character limit check karke)</h3>
+<div class="grid2">
+<div class="card"><h4>RSA · Retail (headlines ≤ 30)</h4><ol class="small">
+<li>5 Mukhi Rudraksha ₹1 / Bead</li><li>Maha Shivratri Offer 2027</li><li>Same Rate: Retail &amp; Wholesale</li><li>Shipping ₹100 Per Order</li><li>Buy 1 or 1008 Beads</li><li>Offer Ends 6 March 2027</li><li>Kanha ASA Official Store</li><li>Secure UPI / Card Payment</li><li>Panchmukhi Rudraksha at ₹1</li><li>7-Day Return Policy</li><li class="hi">शिवरात्रि ऑफ़र: ₹1 प्रति दाना</li><li class="hi">5 मुखी रुद्राक्ष सिर्फ़ ₹1</li>
+</ol>
+<h4>Descriptions (≤ 90)</h4><ol class="small">
+<li>5 Mukhi Rudraksha at ₹1 per bead. Shipping ₹100 per order. Offer till 6 March 2027.</li>
+<li>Book 1 bead or 1,008. Prepaid order on kanhaasa.com. First come, first served.</li>
+<li>Same ₹1 rate for every buyer. Return within 7 days as per policy on product page.</li>
+<li class="hi">5 मुखी रुद्राक्ष ₹1 प्रति दाना। शिपिंग ₹100 प्रति ऑर्डर। ऑफ़र 6 मार्च तक।</li>
+</ol></div>
+<div class="card"><h4>RSA · Wholesale (headlines ≤ 30)</h4><ol class="small">
+<li>Rudraksha Wholesale at ₹1</li><li>5 Mukhi: ₹1 Per Bead in Bulk</li><li>For Temples &amp; Puja Stores</li><li>Dealer Enquiries Welcome</li><li>Transport Quote on WhatsApp</li><li>Lower Freight on Big Orders</li><li>Any Quantity, Same ₹1 Rate</li><li>Shivratri Bulk Orders Open</li><li>Kanha ASA Wholesale Desk</li><li>Offer Ends 6 March 2027</li><li class="hi">रुद्राक्ष होलसेल ₹1 प्रति दाना</li>
+</ol>
+<h4>Descriptions (≤ 90)</h4><ol class="small">
+<li>Temples, puja stores and resellers: 5 Mukhi Rudraksha at ₹1 a bead, any quantity.</li>
+<li>Send quantity and city on WhatsApp. Transport cost quoted by quantity and destination.</li>
+<li>Shivratri distribution? 1,008 or 11,000 beads at the same ₹1 rate. Book early.</li>
+<li class="hi">होलसेल में भी ₹1 प्रति दाना। व्हाट्सऐप पर मात्रा व शहर भेजें, क्वोट पाएँ।</li>
+</ol></div>
+</div>
+<p class="small">Assets: call (91318 05622), sitelinks (Retail order · Wholesale quote · Return policy · Lucky Draw rules, legal ke baad), callouts ("Prepaid only", "Same rate for all", "Offer till 6 Mar"), price asset (5 Mukhi ₹1/bead).</p>
+
+<!-- ===================== F ===================== -->
+<h2 id="whatsapp"><span class="k">F</span>WhatsApp flows</h2>
+<p>WhatsApp Business API (aapke n8n "Sale Automation" aur "SF AI Sales Team" workflow) ke liye. Har message template Meta se approve karwana hoga. Buttons = quick replies.</p>
+
+<div class="wa"><h4>F1 · Welcome / router (ad se aaya pehla message)</h4>
+<div class="bubble">🙏 Har Har Mahadev! Kanha ASA mein swagat hai.
+Shivratri offer: 5 Mukhi Rudraksha ₹1 prati daana (retail aur wholesale dono).
+Aap kya chahte hain?</div>
+<div class="btns"><span>🛒 Apne liye (Retail)</span><span>🏪 Wholesale / Dukaan</span><span>🛕 Mandir / Bulk</span><span>🎁 Lucky Draw jaankari</span></div></div>
+
+<div class="wa"><h4>F2 · Retail</h4>
+<div class="bubble">Bahut badhiya! Kitne daane chahiye? (1, 11, 21, 108 ya koi bhi number likhein)</div>
+<div class="bubble u">11</div>
+<div class="bubble">11 daane × ₹1 = ₹11
+Shipping = ₹100 (retail, ek order)
+Kul = ₹111 · Prepaid (UPI/Card)
+Order link: kanhaasa.com/product/5-mukhi… (quantity 11 pehle se bhari)
+Payment ke baad order number yahin aa jayega. Koi sawaal?</div>
+<div class="btns"><span>Order link bhejo</span><span>Return policy</span><span>Expert se baat</span></div>
+<p class="small">Agar 30 min mein payment nahi: reminder template "Aapka ₹1 Rudraksha order abhi baaki hai. Link: … Offer 6 March tak." (24 ghante mein sirf ek reminder.)</p></div>
+
+<div class="wa"><h4>F3 · Wholesale dealer (qualification)</h4>
+<div class="bubble">Dhanyavaad! Sahi quote ke liye 4 baatein batayein:
+1️⃣ Kitne daane? (kam se kam 1,000 wholesale ke liye)
+2️⃣ Delivery shehar + pincode
+3️⃣ Dukaan / business ka naam
+4️⃣ GST number (ho to)</div>
+<div class="bubble u">10000, Indore 452001, Shiv Puja Bhandar, GST 23ABCDE…</div>
+<div class="bubble">10,000 daane × ₹1 = ₹10,000
+Transport (Indore, 10,000 daane): ₹{quote}, team 2 ghante mein confirm karegi.
+Payment: {advance %} advance, baaki dispatch se pehle. GST invoice milega.
+Dispatch: payment ke {X} din mein (stock ke hisaab se).</div>
+<div class="btns"><span>Quote confirm</span><span>Sample pehle chahiye</span><span>Call back</span></div>
+<p class="small">Qualified lead = qty ≥ 1,000 + pincode + business naam. CRM tag: W-Qualified. Ise Meta CAPI ko "Lead" (custom: QualifiedLead) bhejo, taaki ads sahi log dhoondhein.</p></div>
+
+<div class="wa"><h4>F4 · Mandir / Bulk</h4>
+<div class="bubble">🛕 Mandir seva ke liye dhanyavaad. Batayein:
+• Mandir / sanstha ka naam
+• Kitne daane (1,008 · 5,100 · 11,000 · anya)
+• Kis tarikh tak chahiye
+• Shehar + pincode</div>
+<div class="bubble">Shivratri se pehle delivery ke liye <b>20 Feb 2027 tak</b> order confirm karein, taaki transport mein samay rahe.</div></div>
+
+<div class="wa"><h4>F5 · Lucky Draw sawaal <span class="chip r">legal approval ke baad on karein</span></h4>
+<div class="bubble">🎁 Kanha ASA Maha Shivratri Lucky Draw:
+• Inaam: 10 gram gold coin, sirf <b>1 winner</b>
+• Kaise judein: qualifying purchase (paid order) <b>ya</b> free entry form: kanhaasa.com/lucky-draw
+• Draw: 6 March 2027, LIVE
+• Winner ko ID se verify kiya jayega aur coin tay jagah par khud aakar lena hoga. Courier nahi.
+• Har participant nahi jeetega.
+Pura niyam padhein: kanhaasa.com/lucky-draw</div>
+<div class="btns"><span>Kya main eligible hoon?</span><span>Free entry kaise</span><span>Draw kab hai</span></div>
+<div class="bubble">Eligibility: 18+ saal, Bharat ke nivasi (T&amp;C mein bataye rajyon ko chhodkar), Kanha ASA ke karmchari aur parivaar nahi. Har eligible paid order ya ek free entry = 1 entry (max {N} entries per vyakti).</div></div>
+
+<div class="wa"><h4>F6 · Winner announcement + collection</h4>
+<div class="bubble">🎉 Namaste {Naam} ji, 6 March ke LIVE draw mein aapka entry number {ID} chuna gaya hai.
+Inaam dene se pehle verification:
+1. Sarkari photo ID (Aadhaar/PAN) ki copy
+2. Entry ka saboot (order number ya free entry ID)
+3. PAN (TDS ke liye zaroori)
+Coin {tarikh} ko {jagah}, Rewa par khud aakar lena hoga. Courier se nahi bheja jayega.
+TDS niyam: inaam ki keemat par kanoon ke hisaab se TDS lagega, details call par.
+Kripya 7 din mein jawab dein. Jawab na milne par T&amp;C ke hisaab se alternate winner chuna ja sakta hai.</div>
+<p class="small">Ye message sirf winner ke phone number par. Public post mein sirf naam ka pehla akshar + shehar (winner ki likhit sahmati ke saath).</p></div>
+
+<!-- ===================== G ===================== -->
+<h2 id="landing"><span class="k">G</span>Landing pages</h2>
+<div class="grid2">
+<div class="card"><h3>G1 · Retail purchase page</h3>
+<ol class="small">
+<li><b>Hero:</b> <span class="hi">"5 मुखी रुद्राक्ष · ₹1 प्रति दाना"</span>, asli bead photo, quantity selector (1 / 11 / 21 / 108 / custom), button "Order now (₹1 + ₹100 shipping)".</li>
+<li><b>Price box (saaf):</b> Daana ₹1 × qty · Shipping ₹100 / order · Prepaid only · Total live calculate.</li>
+<li><b>Kya milega:</b> 5 Mukhi daana, size range (asli mm likho), packing photo.</li>
+<li><b>Asli photo/video:</b> aapke 5 Mukhi videos.</li>
+<li><b>Bharosa:</b> 7-day return (shartein), address Rewa, phone, GST invoice. Certification tabhi likho jab document ho.</li>
+<li><b>FAQ:</b> ₹1 mein kaise? · Shipping kitni? · Kab tak pahunchega? · COD hai? (Nahi, prepaid) · Wholesale? → link.</li>
+<li><b>Sticky bar (mobile):</b> "₹1 offer · {N} din baaki · Order now".</li>
+<li><b>Footer note:</b> "Rudraksha dharan aastha ka vishay hai. Hum daane ki quality ki zimmedari lete hain, prabhav ki guarantee nahi."</li>
+</ol></div>
+<div class="card"><h3>G2 · Wholesale / bulk enquiry page</h3>
+<ol class="small">
+<li><b>Hero:</b> "Wholesale mein bhi ₹1 prati daana", button "WhatsApp par quote lo".</li>
+<li><b>Kiske liye:</b> puja stores, mala makers, mandir trust, event organisers, resellers.</li>
+<li><b>Quote form (4 field):</b> Quantity · Pincode · Business naam · Phone. Submit → WhatsApp + n8n "Website Lead Form".</li>
+<li><b>Transport table:</b> example slabs (1k / 5k / 10k / 50k / 1 lakh daane) "approx, final quote pincode par".</li>
+<li><b>Process:</b> Quote → advance → packing (1,000 ke packet) → dispatch → tracking.</li>
+<li><b>Deadline:</b> "Shivratri se pehle delivery ke liye 20 Feb tak confirm karein".</li>
+<li><b>Trust:</b> GST invoice, business address, asli godown/packing photo.</li>
+</ol></div>
+</div>
+
+<h3 id="tnc">G3 · Lucky Draw Terms &amp; Conditions (draft for legal review)</h3>
+<div class="callout stop"><strong>Ye draft hai, legal advice nahi</strong>Kisi bhi ad ya page par Lucky Draw tab tak publish mat karo jab tak ek vakeel ise approve na kar de. Section "Compliance" mein kaaran diye hain.</div>
+<ol class="small">
+<li><b>Organiser:</b> Kanha ASA, {legal entity naam, address, GSTIN}.</li>
+<li><b>Period:</b> Entries {start date} 00:00 IST se 5 March 2027 23:59 IST tak.</li>
+<li><b>Prize:</b> Ek (1) 10 gram gold coin, purity {24K/999}. Prize ka cash vikalp nahi. Sirf ek winner.</li>
+<li><b>Eligibility:</b> 18+ saal, Bharat ke nivasi. {Tamil Nadu aur legal dwara bataye anya rajya} ke nivasi bahar. Kanha ASA ke karmchari, agents aur unke parivaar bahar.</li>
+<li><b>Entry:</b> (a) Har paid order (status processing/completed, cancelled/refunded nahi) = 1 entry; <b>ya</b> (b) Free entry: kanhaasa.com/lucky-draw par naam, phone, shehar bharkar, bina kharid ke, 1 entry per vyakti. Dono raaste ki jeetne ki sambhavna barabar. Max {N} entries per vyakti.</li>
+<li><b>Draw:</b> 6 March 2027, {HH:MM} IST, Facebook/Instagram/YouTube par LIVE. Ek certified random number tool (jaise random.org ka list randomiser) se, ek swatantra gawah/CA ki maujoodgi mein. Poori recording rakhi jayegi.</li>
+<li><b>Announcement:</b> LIVE par entry ID + naam ka pehla akshar + shehar. Poora naam sirf likhit sahmati se.</li>
+<li><b>Verification:</b> Winner ko 7 din mein sarkari photo ID, PAN aur entry ka saboot dena hoga. Jawab na milne ya niyam todne par alternate winner usi recorded draw ki list se.</li>
+<li><b>Collection:</b> Coin {jagah, Rewa} par tay tarikh ko winner khud aakar lega. Courier/post se nahi bheja jayega. Aane-jaane ka kharch winner ka (ya: {Kanha ASA dega}, legal tay kare).</li>
+<li><b>Tax:</b> Inaam ki market value par Income Tax Act ke hisaab se TDS kata jayega/winner dwara jama karaya jayega, coin dene se pehle. Anya tax ki zimmedari winner ki.</li>
+<li><b>No guarantee:</b> Har participant nahi jeetega. Lucky Draw kharid ka kaaran nahi hai. Product ka daam (₹1/daana) aur shipping draw se juda nahi hai.</li>
+<li><b>Data:</b> Entry data sirf draw aur sampark ke liye, DPDP Act ke hisaab se.</li>
+<li><b>Meta/Google:</b> Ye promotion Meta ya Google dwara sponsored, endorsed ya administered nahi hai.</li>
+<li><b>Vivaad:</b> {Rewa, MP} ki adalat ka adhikaar kshetra. Organiser ka faisla, kanoon ke daayre mein, antim.</li>
+</ol>
+
+<!-- ===================== H ===================== -->
+<h2 id="calendar"><span class="k">H</span>Calendar: 26 Nov 2026 – 6 March 2027</h2>
+<div class="tbl"><table>
+<thead><tr><th>Dates</th><th>Phase</th><th>Kya chalega</th><th>Lucky Draw</th><th>Decision point</th></tr></thead>
+<tbody>
+<tr><td>26 Nov – 2 Dec</td><td><b>Fix + Launch prep</b></td><td>Payment test, tracking fix, shipping copy ek karna, Meta billing</td><td>Lawyer ko T&amp;C bhejna</td><td>Asli paid test order successful?</td></tr>
+<tr><td>3 – 9 Dec</td><td><b>7-day test</b></td><td>₹1,000/din (section I ka split): V1, V3, V5, I1, I3</td><td>Nahi</td><td>Day 7: CPA aur qualified lead cost dekho</td></tr>
+<tr><td>10 – 31 Dec</td><td><b>Awareness + Retail sales</b></td><td>Winners scale +20%/48h, V2, V7, V8 add</td><td>Legal approval ka intezaar</td><td>Har Somvar review</td></tr>
+<tr><td>1 – 25 Jan</td><td><b>Wholesale acquisition</b></td><td>W campaign main budget, Google Wholesale Search on, dealer outreach (calls)</td><td>Approve hua to T&amp;C page live, LD awareness shuru (V9, I9)</td><td>Qualified lead → order close rate</td></tr>
+<tr><td>26 Jan – 14 Feb</td><td><b>Retargeting + Bulk push</b></td><td>RT campaign full, V6 mandir bulk, countdown "30 din"</td><td>Har hafte reminder post + WA broadcast (opt-in walon ko)</td><td>Inventory vs orders check</td></tr>
+<tr><td>15 Feb – 20 Feb</td><td><b>Bulk cut-off</b></td><td>"20 Feb tak bulk order confirm karein" messaging</td><td>LIVE ka time announce</td><td>Wholesale dispatch plan lock</td></tr>
+<tr><td>21 Feb – 5 Mar</td><td><b>Final countdown</b></td><td>V4 daily countdown (14 → 1), RT max budget</td><td>V10 LIVE teaser, event reminder ad, entries 5 Mar 23:59 band</td><td>Daily stock check</td></tr>
+<tr><td>6 Mar</td><td><b>Maha Shivratri</b></td><td>Offer ka aakhri din (23:59 IST tak)</td><td><b>LIVE draw</b>, winner announce (ID + shehar)</td><td>Recording save, winner ko F6 message</td></tr>
+<tr><td>7 – 15 Mar</td><td>Wrap-up</td><td>Offer band, sab ads off, last dispatches</td><td>Winner verification, collection date</td><td>Final P&amp;L</td></tr>
+</tbody></table></div>
+
+<!-- ===================== I ===================== -->
+<h2 id="perf"><span class="k">I</span>Budget, scaling aur economics</h2>
+<h3>Pehle 7 din: ₹1,000/din split</h3>
+<div class="tbl"><table>
+<thead><tr><th>Line</th><th class="n">₹/din</th><th>Kyon</th></tr></thead>
+<tbody>
+<tr><td>Meta R · Sales (Purchase, fix ke baad; tab tak Add to Cart)</td><td class="n">400</td><td>Retail ka asli test</td></tr>
+<tr><td>Meta W · WhatsApp wholesale leads</td><td class="n">250</td><td>₹12/chat ka purana record, 1 crore ka raasta yahi hai</td></tr>
+<tr><td>Meta R · WhatsApp retail (Lead campaign, abhi wala)</td><td class="n">100</td><td>Jo website par payment nahi karte, unhe WA se close karo</td></tr>
+<tr><td>Meta B · Brand reach</td><td class="n">100</td><td>Sasti reach, retargeting pool banana</td></tr>
+<tr><td>Google Shopping (5 Mukhi)</td><td class="n">150</td><td>High intent, pehle se chal raha</td></tr>
+<tr><td><b>Kul</b></td><td class="n"><b>1,000</b></td><td>Traffic campaign aur purana 7 Mukhi campaign test ke dauran pause karein</td></tr>
+</tbody></table></div>
+<p class="small">Abhi account mein split alag hai (Sales 600 · Brand 100 · Lead 100 · Traffic 100 · 7 Mukhi 100). Billing hone ke baad upar wala split lagane ke liye mujhe bolein.</p>
+
+<h3>Kill / scale rules (asli paid orders par, pixel par nahi)</h3>
+<ul>
+<li><b>Retail ad set:</b> ₹1,500 kharch ke baad 0 paid order → pause. Cost per paid order ≤ ₹150 → har 48 ghante +20% budget.</li>
+<li><b>Wholesale:</b> Cost per qualified lead (≥1,000 daane) ≤ ₹250 → scale. ₹2,000 kharch par 0 qualified → audience/creative badlo.</li>
+<li><b>Creative:</b> 3 din mein CTR &lt; 0.8% ya hook rate (3s view / impression) &lt; 20% → naya hook.</li>
+<li><b>Sach ka source:</b> WooCommerce paid orders (processing/completed) + WhatsApp CRM "Won" tag. Har roz Meta/Google ke reported purchase se milaan karo.</li>
+</ul>
+
+<h3>Unit economics (aapke costs bharne honge)</h3>
+<p>Sabse zaroori anjaan number hai <b>ek 5 Mukhi daane ki aapki laagat (COGS)</b>. ₹1 ka offer tabhi tik sakta hai jab laagat ₹1 ke aas-paas ya kam ho, ya ise jaan-boojh kar loss-leader rakha jaye. Neeche ki table illustration hai, forecast nahi.</p>
+<div class="tbl"><table>
+<thead><tr><th>Retail order: 11 daane</th><th class="n">COGS ₹0.50/daana</th><th class="n">COGS ₹1/daana</th><th class="n">COGS ₹2/daana</th></tr></thead>
+<tbody>
+<tr><td>Revenue (₹11 + ₹100 shipping; GST included maana)</td><td class="n">111</td><td class="n">111</td><td class="n">111</td></tr>
+<tr><td>GST 5% (andar se)</td><td class="n">−5</td><td class="n">−5</td><td class="n">−5</td></tr>
+<tr><td>Daane ki laagat</td><td class="n">−6</td><td class="n">−11</td><td class="n">−22</td></tr>
+<tr><td>Packing (pouch + box + label), anumaan</td><td class="n">−15</td><td class="n">−15</td><td class="n">−15</td></tr>
+<tr><td>Asli shipping (India Post/courier), anumaan</td><td class="n">−60</td><td class="n">−60</td><td class="n">−60</td></tr>
+<tr><td>Razorpay ~2%</td><td class="n">−2</td><td class="n">−2</td><td class="n">−2</td></tr>
+<tr><td><b>Contribution ad se pehle</b></td><td class="n"><b>23</b></td><td class="n"><b>18</b></td><td class="n"><b>7</b></td></tr>
+<tr><td>Ad cost per paid order (agar ₹150)</td><td class="n">−150</td><td class="n">−150</td><td class="n">−150</td></tr>
+<tr><td><b>Order par munafa/nuksaan</b></td><td class="n"><b>−127</b></td><td class="n"><b>−132</b></td><td class="n"><b>−143</b></td></tr>
+</tbody></table></div>
+<p><b>Nateeja:</b> chhote retail orders har haal mein ad ke saath nuksaan denge. Retail ka kaam hai brand, customer list aur retargeting pool banana. Paisa (aur 1 crore daane) wholesale se aayega. Retail par nuksaan kam karne ke liye "108 daane ₹108 + ₹100" jaise bade pack ko aage rakho.</p>
+<div class="tbl"><table>
+<thead><tr><th>Wholesale order: 10,000 daane</th><th class="n">COGS ₹0.50</th><th class="n">COGS ₹1</th></tr></thead>
+<tbody>
+<tr><td>Revenue daane (₹10,000, GST andar)</td><td class="n">10,000</td><td class="n">10,000</td></tr>
+<tr><td>GST 5%</td><td class="n">−476</td><td class="n">−476</td></tr>
+<tr><td>Laagat</td><td class="n">−5,000</td><td class="n">−10,000</td></tr>
+<tr><td>Packing (1,000 ke 10 packet + carton)</td><td class="n">−300</td><td class="n">−300</td></tr>
+<tr><td>Ad + sales cost per closed dealer (agar ₹1,500)</td><td class="n">−1,500</td><td class="n">−1,500</td></tr>
+<tr><td><b>Contribution</b> (transport alag se charge)</td><td class="n"><b>2,724</b></td><td class="n"><b>−2,276</b></td></tr>
+</tbody></table></div>
+
+<h3>1 crore daane ka gadit (scenarios, guarantee nahi)</h3>
+<div class="tbl"><table>
+<thead><tr><th>Scenario</th><th>Kya maana</th><th class="n">Daane bike</th><th class="n">% of 1 crore</th></tr></thead>
+<tbody>
+<tr><td>A · Sirf ₹1,000/din, 95 din (~₹95k)</td><td>Retail CPA ₹200, avg 15 daane; 30 dealers × 5,000</td><td class="n">~1.6 lakh</td><td class="n">~1.6%</td></tr>
+<tr><td>B · Day 15 se ₹5,000/din (~₹4.1 lakh)</td><td>150 dealers × 8,000 + retail 1,500 orders × 20</td><td class="n">~12.3 lakh</td><td class="n">~12%</td></tr>
+<tr><td>C · Wholesale-led, ₹15,000/din + 3 log ki sales team</td><td>800 dealers × 10,000 + 50 mandir × 30,000 + retail 5,000 × 20</td><td class="n">~96 lakh</td><td class="n">~96%</td></tr>
+</tbody></table></div>
+<div class="callout warn"><strong>Seedhi baat</strong>₹1,000/din se 1 crore daane nahi bikenge. Target sirf tab sambhav hai jab wholesale par phone/WhatsApp sales team ho, budget kai guna bade, aur dealer orders 5,000–50,000 daane ke hon. 7 din ke test ke asli numbers (CPA, qualified lead cost, close rate) aane ke baad scenario dobara banayenge.</div>
+
+<h3>Inventory aur fulfilment</h3>
+<ul>
+<li><b>Stock:</b> 1 crore daane ka source pakka karo (kitna stock haath mein hai, kitna kab aa sakta hai). Offer page par "stock rehne tak" pehle se likha hai, ise ads mein bhi rakho.</li>
+<li><b>Ginti:</b> 1 crore daane gin'na sambhav nahi. Weight se pack karo (100 daane ka ausat weight naap kar), 1,000 ke sealed packet.</li>
+<li><b>Retail packing:</b> 1 vyakti ek din mein ~150–200 retail parcel. 500 orders/din = 3 log + label printer.</li>
+<li><b>Shipping:</b> India Post (₹100 cover karta hai) aur Shiprocket (n8n mein jud chuka hai). Wholesale ke liye transport/parcel service se rate card lo.</li>
+<li><b>Cut-offs:</b> Bulk 20 Feb, retail Shivratri se pehle delivery ke liye 25 Feb ("iske baad ke order Shivratri ke baad pahunch sakte hain").</li>
+</ul>
+
+<!-- ===================== Checklists ===================== -->
+<h2 id="daily">Daily execution checklist</h2>
+<ul class="check">
+<li>10:00: Kal ke WooCommerce paid orders (processing/completed) gino, Meta/Google reported purchases se milaao. Farak 20% se zyada ho to tracking check karo.</li>
+<li>10:15: Meta: har ad set ka spend, CPM, CTR, cost per paid order / per WA chat. Kill/scale rules lagao.</li>
+<li>10:30: Google: search terms report, naye negative keywords jodo.</li>
+<li>11:00: WhatsApp: kal ke saare chats ka jawab, qualified wholesale leads ko CRM mein tag karo, quote bhejo.</li>
+<li>12:00: Pending payment orders ko ek reminder (24 ghante mein ek).</li>
+<li>15:00: Stock aur packing: kal ke orders dispatch hue? Tracking number customers ko gaye?</li>
+<li>18:00: Comments moderation (n8n "Meta Ad Comments AI Reply" ke jawab check karo, galat daava na ho).</li>
+<li>Somvar: weekly review, naye creatives (hook test), budget badlaav.</li>
+<li>Har din (21 Feb se): countdown creative ka number badlo.</li>
+</ul>
+
+<h2 id="compliance">Compliance checklist</h2>
+<div class="callout stop"><strong>Lucky Draw: launch se pehle ye legal sawaal hal hone chahiye</strong>
+<ul>
+<li><b>Lottery kanoon:</b> Bharat mein private lottery mana hai (Lotteries (Regulation) Act 1998, rajya ke lottery kanoon). Kharid se judi "chance" wali scheme lottery maani ja sakti hai. Isliye <b>free entry route</b> (bina kharid) aur barabar sambhavna zaroori maana jaata hai.</li>
+<li><b>Consumer Protection Act 2019:</b> bikri badhane ke liye contest/lottery/game of chance ko "unfair trade practice" mein gina gaya hai. Saaf niyam, barabar mauka aur jhootha vaada na hona zaroori hai.</li>
+<li><b>Tamil Nadu</b> mein Prize Schemes (Prohibition) Act 1979 ke tahat prize schemes par roak hai. Is rajya ko bahar rakhne ki salah aam hai. Anya rajyon ke liye vakeel se poochho.</li>
+<li><b>Prize Competitions Act 1955:</b> lagu hota hai ya nahi, vakeel tay kare.</li>
+<li><b>Tax:</b> lottery/game se jeete inaam par Income Tax Act (sec 194B) ke tahat TDS, aur inaam saamaan ke roop mein ho to coin dene se pehle TDS jama karwana. Winner ka PAN lena.</li>
+<li><b>ASCI code + Meta/Google promotion policy:</b> niyam ka link, "sponsored by Meta nahi" disclaimer, "har koi nahi jeetega".</li>
+<li><b>Site par conflict:</b> product page par likha hai ki coin tabhi milega jab 1 crore daane book honge. Brief mein ye shart nahi. Ek niyam tay karo.</li>
+<li><b>Draw ka saboot:</b> independent gawah/CA, random tool, poori recording, entries ki locked list (draw se pehle hash karke save).</li>
+</ul></div>
+<ul class="check">
+<li>Har ad mein: ₹1 prati daana + shipping (retail ₹100/order, wholesale transport quote) + "6 March 2027 tak".</li>
+<li>"FREE delivery" wala buy-box text hata do ya sach karo.</li>
+<li>Koi swasthya, dhan ya aadhyatmik labh ka vaada nahi ("dhan aayega", "rog door" jaisi baatein nahi).</li>
+<li>"Original Nepal", "Lab certified", "ISO" tabhi jab document ho. Per-bead certificate ka daava ₹1 product par mat karo.</li>
+<li>"₹200 se ₹1" ya koi bhi pehle-ki-keemat wala daava nahi, jab tak wo keemat sach mein li na gayi ho.</li>
+<li>AI-generated tasveer/video par Meta ka "AI info" label. Bead ka AI-version nahi, sirf asli photo.</li>
+<li>Gold coin visual par "representational image" likho.</li>
+<li>Return policy (7 din, unboxing video, shartein) product page aur T&amp;C mein ek jaisi.</li>
+<li>WhatsApp: sirf opt-in walon ko broadcast, Meta-approved templates, STOP ka vikalp.</li>
+<li>DPDP Act: lead/entry data ka uddeshya batao, zaroorat se zyada data mat lo.</li>
+<li>Koi bhi campaign "live" tabhi kaho jab Ads Manager mein delivery ho rahi ho (abhi billing ki wajah se nahi ho rahi).</li>
+</ul>
+
+<footer>Kanha ASA ke liye taiyaar kiya gaya, 26 Nov 2026. Account data: WooCommerce (27 Oct – 25 Nov), Meta Ads (act_2203573946788367), Google Ads via Supermetrics (12–25 Nov). Kanooni hisse jaankari ke liye hain, kanooni salah nahi.</footer>
+</main>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('.copy'); if (!b) return;
+  var box = b.parentElement, clone = box.cloneNode(true);
+  clone.querySelectorAll('.copy,.lab').forEach(function (n) { n.remove(); });
+  var text = clone.textContent.trim();
+  var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
+  try {
+    navigator.clipboard.writeText(text).then(done, function () { selectBox(box); });
+  } catch (_) { selectBox(box); }
+});
+function selectBox(el) {
+  var r = document.createRange(); r.selectNodeContents(el);
+  var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+}
+</script>
